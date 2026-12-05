@@ -1,0 +1,19 @@
+{
+  "name": "Dawn of Cities",
+  "short_name": "Dawn of Cities",
+  "description": "Construye y gestiona tu propia ciudad a lo largo de los siglos",
+  "start_url": "/Dawn-Of-Cities-pre-alfpha/",
+  "scope": "/Dawn-Of-Cities-pre-alfpha/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2b2b2b",
+  "theme_color": "#f5c542",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
