@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
- <link rel="manifest" href="manifest.json">
+<link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#f5c542">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawn Of Cities - Pre-alpha 5.12.26</title>
@@ -25,7 +25,6 @@
   #tiempo { margin-bottom: 4px; }
   #tiempo button { padding: 6px 14px; }
 
-  /* Capas: menú, economía y periódico se abren encima del juego */
   .capa { display: none; position: fixed; inset: 0; z-index: 10; align-items: center; justify-content: center;
           background: rgba(10, 15, 25, 0.94); padding: 12px; overflow: auto; }
   .tarjeta { background: #1f2a3a; border: 2px solid #f5c542; border-radius: 10px; padding: 16px;
@@ -92,12 +91,12 @@
   </div>
   
   <div id="panel-misiones" class="capa">
-  <div class="tarjeta">
-    <h2>🎯 Misiones</h2>
-    <div id="misiones-contenido"></div>
-    <button onclick="cerrarCapa('panel-misiones')">Cerrar</button>
+    <div class="tarjeta">
+      <h2>🎯 Misiones</h2>
+      <div id="misiones-contenido"></div>
+      <button class="grande" onclick="cerrarCapa('panel-misiones')">Cerrar</button>
+    </div>
   </div>
-</div>
 
   <script src="datos.js?v=3"></script>
   <script src="noticias.js?v=2"></script>
@@ -111,11 +110,9 @@
   <script src="paneles.js?v=2"></script>
   <script src="juego.js?v=4"></script>
   <script>
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("sw.js");
-}
- </script>
-</body>
-</html>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
 </body>
 </html>
