@@ -110,6 +110,11 @@
   <script src="guardado.js?v=3"></script>
   <script src="paneles.js?v=2"></script>
   <script src="juego.js?v=4"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+ </script>
 </body>
 </html>
 </body>
