@@ -6,8 +6,8 @@
 // ============================================================
 
 const TAM = 32;          // tamaño de cada casilla en píxeles
-const COLUMNAS = 100;    // el mapa ahora es enorme
-const FILAS = 70;
+const COLUMNAS = 150;    // el mapa ahora es enorme
+const FILAS = 100;
 
 // Los materiales del juego
 const MATERIALES = {
